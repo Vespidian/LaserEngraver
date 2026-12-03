@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "TMC2209") (type "KiCad") (uri "${KIPRJMOD}/TMC2209.pretty") (options "") (descr ""))
 	(lib (name "STM32F103C8Tx_FOOTPRINT") (type "KiCad") (uri "${KIPRJMOD}/STM32F103C8Tx_FOOTPRINT.pretty") (options "") (descr ""))
+	(lib (name "MyFootPrints") (type "KiCad") (uri "${KIPRJMOD}/MyFootPrints.pretty") (options "") (descr ""))
 )
