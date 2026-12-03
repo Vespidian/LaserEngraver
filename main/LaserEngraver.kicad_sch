@@ -4844,12 +4844,6 @@
 		(uuid "b3b6a3a0-17a8-4b83-bc50-09b7af55b950")
 	)
 	(junction
-		(at 146.05 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b5857756-c965-49a2-93c2-ca6ab0e36cd7")
-	)
-	(junction
 		(at 140.97 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4920,6 +4914,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea1a1ab9-02c2-4007-a2c4-bf96c3c060d6")
+	)
+	(junction
+		(at 146.05 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff1d40d0-be5d-4b3d-8ddc-671e4f51489a")
 	)
 	(no_connect
 		(at 41.91 153.67)
@@ -6811,16 +6811,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 22.86) (xy 154.94 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0523fb1-4f0f-4e9d-bcbd-c8c36921de3a")
-	)
-	(wire
-		(pts
 			(xy 226.06 41.91) (xy 229.87 41.91)
 		)
 		(stroke
@@ -7048,6 +7038,16 @@
 			(type default)
 		)
 		(uuid "e8dea4e7-13f3-4014-8180-60d73be18dae")
+	)
+	(wire
+		(pts
+			(xy 146.05 22.86) (xy 154.94 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edc25b40-26da-4038-99fc-2cf00f3aacbd")
 	)
 	(wire
 		(pts
@@ -13244,7 +13244,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1.3k"
 			(at 151.384 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14623,86 +14623,6 @@
 			(project "LaserEngraver"
 				(path "/cbab8c1b-ab80-43d0-89dc-504cd16ada91"
 					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 149.86 22.86 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b8049aa8-7c1d-4a8a-9fb9-971be8e5061c")
-		(property "Reference" "R2B2"
-			(at 149.86 18.796 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1.3K"
-			(at 149.606 20.828 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 149.86 24.638 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 149.86 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e49e1d95-8567-4e8f-9a3a-4b8c4ccc79c9")
-		)
-		(pin "1"
-			(uuid "b409d0e7-f45d-41e5-a4ae-e39e4a5aca85")
-		)
-		(instances
-			(project "LaserEngraver"
-				(path "/cbab8c1b-ab80-43d0-89dc-504cd16ada91"
-					(reference "R2B2")
 					(unit 1)
 				)
 			)
@@ -17119,15 +17039,15 @@
 			"96e85ccc-6e81-474e-a0a8-151f37f3832d" "9f007197-88c4-4d79-8e04-6268eb626187"
 			"a4a52c4c-9ecd-4b21-aef8-bd31ae08b50b" "a6e1351f-94cb-430a-9976-f5806112d5a1"
 			"b1a8ccf5-3c21-418b-9102-e700d7a2a526" "b3b6a3a0-17a8-4b83-bc50-09b7af55b950"
-			"b5857756-c965-49a2-93c2-ca6ab0e36cd7" "b8049aa8-7c1d-4a8a-9fb9-971be8e5061c"
 			"b831c828-5bb1-4fce-ad50-7beb2bd3e138" "b9f2e55f-8204-4052-9315-513b358132bf"
 			"bce979b5-2b4e-49a4-a719-3c9705dfee23" "bd3ddb80-2f5b-4bad-8d00-35cd4c536573"
 			"c16b34d3-beda-4e2f-9af2-cbe5c7be0f0a" "c7393c83-1af0-4d65-9d86-9e931b810672"
-			"cc6c9e86-4523-4899-8591-93ce4b213c9a" "d0523fb1-4f0f-4e9d-bcbd-c8c36921de3a"
-			"dca30590-1bc8-41be-b4cf-b3e8d27d58c1" "dd476fe7-5d45-4125-abc9-03729b5c2363"
-			"e28a942c-8a32-4dba-b4dc-78bcc66e5c48" "e4072798-e15e-4099-b02d-c4b334abcab4"
-			"ea014983-6e83-45ec-9162-e03c6044eb9e" "fa1e85a3-e022-4ea5-9686-f98d6c6e691a"
-			"fbf0df6d-8968-490c-925f-78e9857a5b70" "ff777b6f-1344-4e31-afd3-aae4070b7ad5"
+			"cc6c9e86-4523-4899-8591-93ce4b213c9a" "dca30590-1bc8-41be-b4cf-b3e8d27d58c1"
+			"dd476fe7-5d45-4125-abc9-03729b5c2363" "e28a942c-8a32-4dba-b4dc-78bcc66e5c48"
+			"e4072798-e15e-4099-b02d-c4b334abcab4" "ea014983-6e83-45ec-9162-e03c6044eb9e"
+			"edc25b40-26da-4038-99fc-2cf00f3aacbd" "fa1e85a3-e022-4ea5-9686-f98d6c6e691a"
+			"fbf0df6d-8968-490c-925f-78e9857a5b70" "ff1d40d0-be5d-4b3d-8ddc-671e4f51489a"
+			"ff777b6f-1344-4e31-afd3-aae4070b7ad5"
 		)
 	)
 	(group ""
