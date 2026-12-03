@@ -8457,7 +8457,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TMC2209:MKS_FOOTPRINT_TMC2209"
 			(at 41.91 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8666,7 +8666,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TMC2209:MKS_FOOTPRINT_TMC2209"
 			(at 41.91 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8797,7 +8797,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 			(at 17.78 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8885,7 +8885,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 217.678 75.692 90)
 			(hide yes)
 			(show_name no)
@@ -8966,7 +8966,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 214.63 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9045,7 +9045,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9150,7 +9150,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 			(at 17.78 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9394,7 +9394,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9499,7 +9499,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 			(at 17.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9662,7 +9662,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9847,7 +9847,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 224.79 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9929,7 +9929,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 162.052 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -10010,7 +10010,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-201AD_P15.24mm_Horizontal"
 			(at 142.494 41.148 0)
 			(hide yes)
 			(show_name no)
@@ -10171,7 +10171,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 99.822 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -10543,7 +10543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 204.47 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10625,7 +10625,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 187.96 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -10721,7 +10721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47e06d15-d8e9-4bfe-8ac3-97f119d4117c")
-		(property "Reference" "Cin"
+		(property "Reference" "Cin1"
 			(at 108.712 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10743,7 +10743,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 104.394 37.338 0)
 			(hide yes)
 			(show_name no)
@@ -10785,7 +10785,7 @@
 		(instances
 			(project "LaserEngraver"
 				(path "/cbab8c1b-ab80-43d0-89dc-504cd16ada91"
-					(reference "Cin")
+					(reference "Cin1")
 					(unit 1)
 				)
 			)
@@ -10981,7 +10981,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
 			(at 234.95 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11061,7 +11061,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -11245,7 +11245,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 234.95 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11324,7 +11324,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11429,7 +11429,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 113.03 169.672 90)
 			(hide yes)
 			(show_name no)
@@ -11511,7 +11511,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 151.892 27.178 90)
 			(hide yes)
 			(show_name no)
@@ -11670,7 +11670,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TMC2209:MKS_FOOTPRINT_TMC2209"
 			(at 41.91 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11803,7 +11803,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
 			(at 213.106 64.262 0)
 			(hide yes)
 			(show_name no)
@@ -12200,7 +12200,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x03_P2.54mm_Vertical"
 			(at 227.076 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -12374,7 +12374,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 			(at 17.78 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -12462,7 +12462,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
 			(at 218.44 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -12542,7 +12542,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
 			(at 17.78 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12706,7 +12706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TMC2209:MKS_FOOTPRINT_TMC2209"
 			(at 41.91 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -12993,7 +12993,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TMC2209:MKS_FOOTPRINT_TMC2209"
 			(at 41.91 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -13125,7 +13125,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
 			(at 234.95 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13421,7 +13421,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7393c83-1af0-4d65-9d86-9e931b810672")
-		(property "Reference" "Cout"
+		(property "Reference" "Cout1"
 			(at 161.544 38.7349 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13443,7 +13443,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 164.084 39.878 0)
 			(hide yes)
 			(show_name no)
@@ -13485,7 +13485,7 @@
 		(instances
 			(project "LaserEngraver"
 				(path "/cbab8c1b-ab80-43d0-89dc-504cd16ada91"
-					(reference "Cout")
+					(reference "Cout1")
 					(unit 1)
 				)
 			)
@@ -13603,7 +13603,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
 			(at 139.065 163.83 90)
 			(hide yes)
 			(show_name no)
@@ -13761,7 +13761,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -13866,7 +13866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -14051,7 +14051,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 217.678 62.992 90)
 			(hide yes)
 			(show_name no)
@@ -14288,7 +14288,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 116.84 159.512 90)
 			(hide yes)
 			(show_name no)
@@ -14369,7 +14369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector:FanPinHeader_1x03_P2.54mm_Vertical"
 			(at 214.376 21.082 0)
 			(hide yes)
 			(show_name no)
@@ -14531,7 +14531,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14637,7 +14637,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 194.31 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -14717,7 +14717,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_12x12mm_H8mm"
 			(at 153.924 34.798 0)
 			(hide yes)
 			(show_name no)
@@ -14777,7 +14777,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff777b6f-1344-4e31-afd3-aae4070b7ad5")
-		(property "Reference" "R2B"
+		(property "Reference" "R2B1"
 			(at 157.734 24.892 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14787,7 +14787,7 @@
 				)
 			)
 		)
-		(property "Value" "1.683K"
+		(property "Value" "1.8K"
 			(at 157.988 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14797,7 +14797,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 157.734 19.05 90)
 			(hide yes)
 			(show_name no)
@@ -14839,7 +14839,7 @@
 		(instances
 			(project "LaserEngraver"
 				(path "/cbab8c1b-ab80-43d0-89dc-504cd16ada91"
-					(reference "R2B")
+					(reference "R2B1")
 					(unit 1)
 				)
 			)
